@@ -1,93 +1,99 @@
-# Hi, I'm Manoj Sajjan 
+Hello there, I am Manoj Sajjan.
 
-Electrical and Electronics Engineering student at **BMS College of Engineering** with a strong interest in **Backend Development, Cloud Computing, and Scalable Application Development**. I enjoy building backend systems, working with databases, and exploring cloud technologies to design practical and efficient software solutions.
+Undergraduate | Electrical and Electronics Engineering | Embedded Systems | Motor Control | Robotics | Cloud Computing
 
----
+I am currently studying for my B.E. degree in Electrical and Electronics Engineering at BMS College of Engineering, Bengaluru. I have a keen interest for applying engineering to solve real world problems involving both software and hardware.
+Some of my areas of interest are; Embedded Systems, Motor Control, Robotics and Cloud Computing. I like to utilise micro-controller technology, formulate control algorithms and design electronic as well as intelligent automated systems.
+At present I am involved in various projects including; an AI enabled “Underground Mine Safety Rover”, and investigating further into areas of motor and embedded system technology.
 
-## About Me
--  Pursuing **B.E. in Electrical and Electronics Engineering** at **BMSCE**
--  Interested in **Java Backend Development, Spring Boot, SQL, and AWS Cloud**
--  Currently learning **AWS, Spring Boot, and Data Structures & Algorithms**
--  Building projects to strengthen **backend development, cloud deployment, and problem-solving skills**
+About Me
+Pursuing B.E. (Electrical and Electronics Engineering), at BMS College of Engineering.
 
----
+Interested in Embedded Systems and related fields such as Power Electronics, Motor Control and Robotics.
+Engaged in robotic and autonomous technologies as well as smart safety technologies.
 
-## Tech Stack
-### Languages
-- Java, Python, C++, SQL
+Investigating micro-controllers, sensors and control methods such as PID. As well as looking at ways to combine software and hardware.
+AWS Certified Solutions Architect – Associate.
 
-### Backend & Development
-- Spring Boot, REST APIs, JDBC, JPA, Hibernate
-- Maven, Postman, Git, GitHub
+Passionate about applying engineering, coding and innovation to create new and useful solutions.
 
-### Database
-- PostgreSQL, MySQL, H2
+Technical Skills
 
-### Cloud & Platforms
-- AWS (S3, IAM, EC2, VPC, Auto Scaling, NAT Gateway, Elastic IP)
-- IntelliJ IDEA, VS Code
+Languages
+C, C++ and Python, Java.
+Embedded and Hardware
+Micro-controllers, Embedded C code, Pulse Width Modulation and PID control.
+Motor control and sensor interfacing.
+UART, SPI, I²C and Analogue to Digital/Digital to Analogue conversion.
 
-### Core Areas
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- DBMS
-- Computer Networks
-- Software Engineering
+Electronics and Electrical Engineering
+Power Electronics.
+Electrical Machines.
+Control Systems.
+Digital Electronics.
+Circuit Analysis.
 
----
+Designs and Simulation
+MATLAB and Simulink.
+LTspice and KiCad.
+PCB design.
 
-## Projects
+Cloud and Code
+AWS technologies (EC2, S3, IAM and VPC).
+Git and GitHub.
+PlatformIO
 
-### 1) SeasonOS / SeasonalLife
-A full-stack lifestyle and wellness management platform designed to help users manage routines, medicines, goals, and seasonal recommendations.
+Projects
+Encoder Based DC Motor Controller
+Power Electronics | Embedded Systems | Motor Control
+Creating a DC motor controller utilising an encoder and micro-controller.
 
-**Highlights**
-- Built backend APIs for routines, medicines, goals, and dashboard modules
-- Implemented authentication and authorization using **Spring Security + JWT**
-- Integrated **PostgreSQL** for persistent data storage
-- Connected backend services with a frontend interface for user interaction
-- Focused on modular design to support future feature expansion and deployment
+Notable Features
+Producing an H bridge motor controller using MOSFETs and IR2110S driver ICs.
+Implementing speed control using PID and encoder data to provide position feedback.
+Investigating switch losses and analysing a circuit’s performance in LTspice.
+Tools and Technologies: CH32V203, IR2110S, MOSFETs, Embedded C, LTspice.
 
-**Tech Used:** Java, Spring Boot, PostgreSQL, React, JWT, REST APIs
+NexaRescue – AI Enabled “Underground Mine Safety Rover”
+Smart India Hackathon 2026 | Embedded Systems | Edge AI
+Designing a smart system for mine safety, which includes environmental, personnel and autonomous rover inspection functionality.
+Notable Features
+Investigating real time environmental, gas and temperature sensing.
+Utilising micro-controllers and communications technology for multi-point sensing.
+Investigating Edge AI for smart detection and communications functionality.
+Designing a combined hardware solution for subterranean mine safety.
+Tools and Technologies: CH32V203, ESP32-S3, SX1262 LoRa, Edge AI.
 
----
 
-### 2) Quiz Application
-A full-stack quiz platform that supports question management, quiz generation, and scoring.
+AWS Cloud Architecture
+Cloud Computing | AWS | Infrastructure
+Acquiring practical knowledge and skills in AWS cloud infrastructure and application architecture scalability.
+Notable Features
+Utilising EC2 for computing and application hosting.
+Investigating S3 as a cloud storage option.
+Establishing IAM for defining user and access rights.
+Investigating VPC networking, NAT Gateway and Elastic IP.
+Investigating Auto Scaling and infrastructure scalability.
 
-**Highlights**
-- Developed backend APIs for question management and quiz creation
-- Integrated database operations for storing questions and quiz data
-- Implemented quiz flow and score calculation logic
-- Connected backend and frontend for a complete quiz experience
+Tools and Technologies: AWS (EC2, S3, IAM, VPC), NAT Gateway, Auto Scaling.
 
-**Tech Used:** Java, Spring Boot, PostgreSQL, React
+Academic Subjects
+Power Electronics.
+Electrical Machines.
+Control Systems.
+Digital Electronics.
+Micro-controllers and Embedded Systems.
+Signals and Systems.
+Circuit Theory.
 
----
+Certifications and Achievements
+AWS Certified Solutions Architect – Associate.
+Smart India Hackathon (SIH) 2026 – Participant.
 
-### 3) AWS Cloud Learning Projects
-Worked on hands-on AWS implementations and cloud architecture concepts as part of my cloud learning journey.
 
-**Covered Concepts / Services**
-- Amazon S3 for storage, object management, and versioning concepts
-- IAM for secure access control and permission management
-- EC2 fundamentals for compute and application deployment basics
-- VPC fundamentals, including networking concepts, NAT Gateway, and Elastic IP
-- Auto Scaling and high-availability concepts for scalable system design
-- Cloud architecture concepts for designing and deploying reliable applications
+How To Contact Me
 
-**Focus:** Strengthening practical understanding of cloud services and learning how scalable applications are designed and deployed on AWS.
-
----
-
-## Current Focus
-- Backend Development with **Java + Spring Boot**
-- Strengthening **DSA and problem-solving**
-- Learning **AWS Cloud Architecture**
-- Building projects with better deployment and scalability practices
-
----
-
-## Connect with Me
-- LinkedIn: [linkedin.com/in/manojsajjan](https://linkedin.com/in/manojsajjan)
-- Email: sajjanmanoj26@gmail.com
+Email – sajjanmanoj26@gmail.com
+LinkedIn – linkedin.com/in/manojsajjan
+GitHub – github.com/MANOJ200598
+I am interested in Embedded Systems, smart automation, robotics and using technology to address real life issues.
